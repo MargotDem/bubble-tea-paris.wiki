@@ -2,7 +2,7 @@
 
 ### Version 1 :
 
-* [Lien Trello](https://trello.com/b/uPKmf4eG/bubble-tea-paris-lots-fonctionnels) (lots fonctionnels)
+* [Lien Trello](https://trello.com/b/uPKmf4eG/bubble-tea-paris-lots-fonctionnels) (lots fonctionnels, v1 en rouge)
 
 
 * [Diagramme des cas d'usage](https://drive.google.com/file/d/1IuQ4iQkNprytl1LxHuAqMKwWBty5uixa/view?usp=sharing)
